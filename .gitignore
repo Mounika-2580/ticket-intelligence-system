@@ -1,0 +1,27 @@
+# Secrets / env
+.env
+.env.*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Data / models / reports (local artifacts)
+data/*.db
+data/*.sqlite*
+models/*.bin
+models/*.gguf
+reports/*.tmp
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

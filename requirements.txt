@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+nltk
+joblib
+streamlit
+fastapi
+uvicorn
+# LLM backend: local Ollama (llama3.2) via HTTP - no Python package / API key needed

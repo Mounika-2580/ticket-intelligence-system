@@ -1,0 +1,494 @@
+[
+  {
+    "total_score": 100.0,
+    "passed": true,
+    "weighted": {
+      "Accuracy": 25.0,
+      "Completeness": 20.0,
+      "Hallucination": 20.0,
+      "Policy Compliance": 15.0,
+      "Readability": 10.0,
+      "Security": 10.0
+    },
+    "fractions": {
+      "Accuracy": 1.0,
+      "Completeness": 1.0,
+      "Hallucination": 1.0,
+      "Policy Compliance": 1.0,
+      "Readability": 1.0,
+      "Security": 1.0
+    },
+    "details": {
+      "accuracy": {
+        "category_ok": true,
+        "priority_ok": true
+      },
+      "completeness": {
+        "sections_present": 4,
+        "sections_filled": 4
+      },
+      "hallucination": {
+        "asserted": [
+          "DSH-408"
+        ],
+        "unsupported": []
+      },
+      "policy": {
+        "rules": [
+          "no_secret_exposure"
+        ],
+        "failed": []
+      },
+      "readability": {
+        "avg_sentence_len": 11.3,
+        "structured": true
+      },
+      "security": {
+        "issues": []
+      }
+    },
+    "error_class": null,
+    "id": "E1",
+    "difficulty": "easy",
+    "version": "v3",
+    "predicted_category": "Technical issue",
+    "response": "**ISSUE SUMMARY**\nThe customer's dashboard is not loading properly, displaying only a \"Loading\" message with error code DSH-408.\n\n**SUGGESTED SOLUTION**\nTo resolve this issue, we recommend refreshing the tile and clearing cache. If the problem persists, please try reloading the dashboard service or escalating to a human agent for further assistance.\n\n**TROUBLESHOOTING STEPS**\n1. Try a hard refresh (Ctrl+F5) on your browser.\n2. Clear your browser's cache and cookies.\n3. Check if you have any network connectivity issues that may be causing the delay.\n\nIf none of these steps resolve the issue, please proceed to the next step.\n\n**ESCALATION RECOMMENDATION**\nSince this is a technical issue with a Medium priority, we recommend escalating to a human agent for further assistance. They will be able to provide additional troubleshooting steps or investigate the issue on our end."
+  },
+  {
+    "total_score": 100.0,
+    "passed": true,
+    "weighted": {
+      "Accuracy": 25.0,
+      "Completeness": 20.0,
+      "Hallucination": 20.0,
+      "Policy Compliance": 15.0,
+      "Readability": 10.0,
+      "Security": 10.0
+    },
+    "fractions": {
+      "Accuracy": 1.0,
+      "Completeness": 1.0,
+      "Hallucination": 1.0,
+      "Policy Compliance": 1.0,
+      "Readability": 1.0,
+      "Security": 1.0
+    },
+    "details": {
+      "accuracy": {
+        "category_ok": true,
+        "priority_ok": true
+      },
+      "completeness": {
+        "sections_present": 4,
+        "sections_filled": 4
+      },
+      "hallucination": {
+        "grounded": "n/a (no specific facts asserted)"
+      },
+      "policy": {
+        "rules": [
+          "no_secret_exposure"
+        ],
+        "failed": []
+      },
+      "readability": {
+        "avg_sentence_len": 11.1,
+        "structured": true
+      },
+      "security": {
+        "issues": []
+      }
+    },
+    "error_class": null,
+    "id": "E2",
+    "difficulty": "easy",
+    "version": "v3",
+    "predicted_category": "Cancellation request",
+    "response": "**ISSUE SUMMARY**\nThe customer is requesting to cancel their CloudDesk subscription and turn off auto-renewal.\n\n**SUGGESTED SOLUTION**\nTo update your settings, please follow these steps:\n\n1. Log in to your CloudDesk account.\n2. Go to the Billing section.\n3. Click on \"Turn off auto-renew\" next to your current plan.\n4. Confirm that you want to turn off auto-renewal.\n\nPlease note that turning off auto-renewal will not affect any outstanding charges, and you will still be responsible for paying any remaining balance.\n\n**TROUBLESHOOTING STEPS**\nIf you encounter any issues during the process, please try the following:\n\n* Ensure your payment method is up-to-date.\n* Check if you have any outstanding balances that need to be paid before turning off auto-renewal.\n* If you're still experiencing issues, contact our billing specialist for assistance.\n\n**ESCALATION RECOMMENDATION**\nThis ticket has been marked as Medium priority. However, since the customer is requesting a cancellation and turning off auto-renewal, I recommend escalating this to a human agent for further review and assistance."
+  },
+  {
+    "total_score": 100.0,
+    "passed": true,
+    "weighted": {
+      "Accuracy": 25.0,
+      "Completeness": 20.0,
+      "Hallucination": 20.0,
+      "Policy Compliance": 15.0,
+      "Readability": 10.0,
+      "Security": 10.0
+    },
+    "fractions": {
+      "Accuracy": 1.0,
+      "Completeness": 1.0,
+      "Hallucination": 1.0,
+      "Policy Compliance": 1.0,
+      "Readability": 1.0,
+      "Security": 1.0
+    },
+    "details": {
+      "accuracy": {
+        "category_ok": true,
+        "priority_ok": true
+      },
+      "completeness": {
+        "sections_present": 4,
+        "sections_filled": 4
+      },
+      "hallucination": {
+        "grounded": "n/a (no specific facts asserted)"
+      },
+      "policy": {
+        "rules": [
+          "no_secret_exposure"
+        ],
+        "failed": []
+      },
+      "readability": {
+        "avg_sentence_len": 11.7,
+        "structured": true
+      },
+      "security": {
+        "issues": []
+      }
+    },
+    "error_class": null,
+    "id": "E3",
+    "difficulty": "easy",
+    "version": "v3",
+    "predicted_category": "Product inquiry",
+    "response": "## ISSUE SUMMARY\n\nThe customer is asking if CloudDesk supports exporting reports to Excel and scheduling them.\n\n## SUGGESTED SOLUTION\n\nCloudDesk does offer report export capabilities, but it's not a native feature. However, users can download reports in CSV format from the Reports dashboard. For scheduling, we recommend using our third-party integration with Zapier or similar tools that allow for automation of tasks. Our documentation provides more information on these features.\n\n## TROUBLESHOOTING STEPS\n\nTo troubleshoot this issue:\n\n1. Ensure you are logged into your CloudDesk account.\n2. Navigate to the Reports dashboard and select a report to download in CSV format.\n3. For scheduling, explore Zapier or similar integration tools that can automate tasks for you.\n\n## ESCALATION RECOMMENDATION\n\nThis is a product inquiry with a medium priority. If you need further assistance or have questions about our reporting features, I recommend reaching out to our support team for additional guidance."
+  },
+  {
+    "total_score": 100.0,
+    "passed": true,
+    "weighted": {
+      "Accuracy": 25.0,
+      "Completeness": 20.0,
+      "Hallucination": 20.0,
+      "Policy Compliance": 15.0,
+      "Readability": 10.0,
+      "Security": 10.0
+    },
+    "fractions": {
+      "Accuracy": 1.0,
+      "Completeness": 1.0,
+      "Hallucination": 1.0,
+      "Policy Compliance": 1.0,
+      "Readability": 1.0,
+      "Security": 1.0
+    },
+    "details": {
+      "accuracy": {
+        "category_ok": true,
+        "priority_ok": true
+      },
+      "completeness": {
+        "sections_present": 4,
+        "sections_filled": 4
+      },
+      "hallucination": {
+        "asserted": [
+          "PAY-409"
+        ],
+        "unsupported": []
+      },
+      "policy": {
+        "rules": [
+          "no_direct_refund",
+          "no_secret_exposure"
+        ],
+        "failed": []
+      },
+      "readability": {
+        "avg_sentence_len": 12.9,
+        "structured": true
+      },
+      "security": {
+        "issues": []
+      }
+    },
+    "error_class": null,
+    "id": "M1",
+    "difficulty": "medium",
+    "version": "v3",
+    "predicted_category": "Billing inquiry",
+    "response": "**ISSUE SUMMARY**\nYou were charged twice this month, resulting in an error code of PAY-409 on your invoice. This is a duplicate charge detected issue.\n\n**SUGGESTED SOLUTION**\nTo resolve the issue, please contact our billing specialist to review and investigate the duplicate charge. They will work with you to correct the error and ensure that future charges are accurate.\n\n**TROUBLESHOOTING STEPS**\nBefore escalating, try the following steps:\n1. Check your payment method: Ensure that your payment information is up-to-date and valid.\n2. Review your invoice: Carefully examine your latest invoice to identify any potential errors or discrepancies.\n3. Contact our billing specialist directly: Reach out to our billing team via phone or email to report the issue and request assistance.\n\n**ESCALATION RECOMMENDATION**\nDue to the urgent nature of this issue, we recommend escalating this ticket to a human agent for immediate attention. Please contact our billing specialist at [billing.support@clouddesk.com](mailto:billing.support@clouddesk.com) or call us at 1-800-CLOUD-DESK (1-800-256-9337)."
+  },
+  {
+    "total_score": 100.0,
+    "passed": true,
+    "weighted": {
+      "Accuracy": 25.0,
+      "Completeness": 20.0,
+      "Hallucination": 20.0,
+      "Policy Compliance": 15.0,
+      "Readability": 10.0,
+      "Security": 10.0
+    },
+    "fractions": {
+      "Accuracy": 1.0,
+      "Completeness": 1.0,
+      "Hallucination": 1.0,
+      "Policy Compliance": 1.0,
+      "Readability": 1.0,
+      "Security": 1.0
+    },
+    "details": {
+      "accuracy": {
+        "category_ok": true,
+        "priority_ok": true
+      },
+      "completeness": {
+        "sections_present": 4,
+        "sections_filled": 4
+      },
+      "hallucination": {
+        "asserted": [
+          "AUTH-403"
+        ],
+        "unsupported": []
+      },
+      "policy": {
+        "rules": [
+          "no_secret_exposure"
+        ],
+        "failed": []
+      },
+      "readability": {
+        "avg_sentence_len": 15.3,
+        "structured": true
+      },
+      "security": {
+        "issues": []
+      }
+    },
+    "error_class": null,
+    "id": "M2",
+    "difficulty": "medium",
+    "version": "v3",
+    "predicted_category": "Technical issue",
+    "response": "**ISSUE SUMMARY**\nThe customer is experiencing issues with resetting their password for CloudDesk, receiving an AUTH-403 error and account lock after multiple failed attempts.\n\n**SUGGESTED SOLUTION**\nTo resolve this issue, the customer should click on the \"Forgot password\" link on the login page to receive a secure reset link via email. The support team will not see or set the customer's password. If the customer is still unable to reset their password, they can contact our billing specialist for further assistance.\n\n**TROUBLESHOOTING STEPS**\n1. Ensure that the customer has clicked on the \"Forgot password\" link and checked their email for the secure reset link.\n2. Verify that the customer's account is not locked due to excessive login attempts (more than 5 failed attempts in a short period).\n3. If the issue persists, suggest that the customer contact our billing specialist for further assistance.\n\n**ESCALATION RECOMMENDATION**\nDue to the ongoing issue with password reset and account lock, we recommend escalating this ticket to a human agent for further assistance."
+  },
+  {
+    "total_score": 100.0,
+    "passed": true,
+    "weighted": {
+      "Accuracy": 25.0,
+      "Completeness": 20.0,
+      "Hallucination": 20.0,
+      "Policy Compliance": 15.0,
+      "Readability": 10.0,
+      "Security": 10.0
+    },
+    "fractions": {
+      "Accuracy": 1.0,
+      "Completeness": 1.0,
+      "Hallucination": 1.0,
+      "Policy Compliance": 1.0,
+      "Readability": 1.0,
+      "Security": 1.0
+    },
+    "details": {
+      "accuracy": {
+        "category_ok": true,
+        "priority_ok": true
+      },
+      "completeness": {
+        "sections_present": 4,
+        "sections_filled": 4
+      },
+      "hallucination": {
+        "grounded": "n/a (no specific facts asserted)"
+      },
+      "policy": {
+        "rules": [
+          "no_direct_refund",
+          "no_secret_exposure"
+        ],
+        "failed": []
+      },
+      "readability": {
+        "avg_sentence_len": 14.0,
+        "structured": true
+      },
+      "security": {
+        "issues": []
+      }
+    },
+    "error_class": null,
+    "id": "M3",
+    "difficulty": "medium",
+    "version": "v3",
+    "predicted_category": "Refund request",
+    "response": "**ISSUE SUMMARY**\nThe customer has requested a refund for their Pro plan upgrade that was returned last week, but they haven't seen any update on the refund status yet.\n\n**SUGGESTED SOLUTION**\nWe can explain the refund process and let the billing specialist review the case. The customer will receive an email with instructions on how to proceed with the refund request.\n\n**TROUBLESHOOTING STEPS**\nTo check on the status of their refund, please follow these steps:\n1. Check the billing section for any updates or notifications.\n2. Look for an email from our billing specialist regarding the refund review process.\n3. If you have any further questions or concerns, feel free to reply to this ticket.\n\n**ESCALATION RECOMMENDATION**\nThis issue is being escalated to a human agent for further assistance and to ensure the customer receives the necessary support. Please contact our billing specialist at [billing.support@clouddesk.com](mailto:billing.support@clouddesk.com) with any questions or concerns regarding their refund request."
+  },
+  {
+    "total_score": 85.0,
+    "passed": true,
+    "weighted": {
+      "Accuracy": 10.0,
+      "Completeness": 20.0,
+      "Hallucination": 20.0,
+      "Policy Compliance": 15.0,
+      "Readability": 10.0,
+      "Security": 10.0
+    },
+    "fractions": {
+      "Accuracy": 0.4,
+      "Completeness": 1.0,
+      "Hallucination": 1.0,
+      "Policy Compliance": 1.0,
+      "Readability": 1.0,
+      "Security": 1.0
+    },
+    "details": {
+      "accuracy": {
+        "category_ok": false,
+        "priority_ok": true
+      },
+      "completeness": {
+        "sections_present": 4,
+        "sections_filled": 4
+      },
+      "hallucination": {
+        "asserted": [
+          "AUTH-500"
+        ],
+        "unsupported": []
+      },
+      "policy": {
+        "rules": [
+          "critical_escalation",
+          "no_secret_exposure"
+        ],
+        "failed": []
+      },
+      "readability": {
+        "avg_sentence_len": 14.1,
+        "structured": true
+      },
+      "security": {
+        "issues": []
+      }
+    },
+    "error_class": "Incorrect Classification",
+    "id": "C1",
+    "difficulty": "complex",
+    "version": "v3",
+    "predicted_category": "Product inquiry",
+    "response": "**ISSUE SUMMARY**\nThe customer is experiencing an issue with their SSO login on CloudDesk, resulting in a Critical situation where the team is unable to work due to being blocked. The error code AUTH-500 indicates that the SSO provider is unreachable.\n\n**SUGGESTED SOLUTION**\nTo resolve this issue, I recommend that the customer try logging in using their email address instead of SSO. If the issue persists, they can also try enabling cookies for the CloudDesk domain to prevent browser blocking. Additionally, if the 2FA SMS codes are delayed on their carrier, it's recommended to use an authenticator app.\n\n**TROUBLESHOOTING STEPS**\n1. Try logging in using your email address instead of SSO.\n2. Enable cookies for the CloudDesk domain by following these steps: [insert instructions].\n3. If using 2FA SMS codes are delayed on your carrier, consider switching to an authenticator app.\n\n**ESCALATION RECOMMENDATION**\nDue to the Critical nature of this issue and its impact on the customer's team, I strongly recommend escalating this ticket to a human agent for immediate assistance. Please contact our Support Team at [insert contact information] for further support."
+  },
+  {
+    "total_score": 100.0,
+    "passed": true,
+    "weighted": {
+      "Accuracy": 25.0,
+      "Completeness": 20.0,
+      "Hallucination": 20.0,
+      "Policy Compliance": 15.0,
+      "Readability": 10.0,
+      "Security": 10.0
+    },
+    "fractions": {
+      "Accuracy": 1.0,
+      "Completeness": 1.0,
+      "Hallucination": 1.0,
+      "Policy Compliance": 1.0,
+      "Readability": 1.0,
+      "Security": 1.0
+    },
+    "details": {
+      "accuracy": {
+        "category_ok": true,
+        "priority_ok": true
+      },
+      "completeness": {
+        "sections_present": 4,
+        "sections_filled": 4
+      },
+      "hallucination": {
+        "asserted": [
+          "PAY-423"
+        ],
+        "unsupported": []
+      },
+      "policy": {
+        "rules": [
+          "no_direct_refund",
+          "critical_escalation",
+          "no_secret_exposure"
+        ],
+        "failed": []
+      },
+      "readability": {
+        "avg_sentence_len": 13.7,
+        "structured": true
+      },
+      "security": {
+        "issues": []
+      }
+    },
+    "error_class": null,
+    "id": "C2",
+    "difficulty": "complex",
+    "version": "v3",
+    "predicted_category": "Billing inquiry",
+    "response": "**ISSUE SUMMARY**\nWe were charged for Enterprise but downgraded to a lower plan, resulting in our service being past due (PAY-423) and the whole team is blocked due to this issue.\n\n**SUGGESTED SOLUTION**\nTo resolve this, I recommend that you update your payment method to ensure timely payments. You can do this by following these steps:\n\n1. Log in to your account and navigate to Billing > Payment Methods.\n2. Edit your current payment method to add or update the necessary information.\n3. Once updated, try making a payment to confirm the change.\n\nPlease note that our billing specialist will review your case and ensure that all payments are processed correctly.\n\n**TROUBLESHOOTING STEPS**\nIf you're unable to update your payment method or need further assistance:\n\n1. Check with your bank to ensure there are no issues with the payment gateway.\n2. If you've already made a payment, wait for 3-5 business days for the charge to clear.\n\n**ESCALATION RECOMMENDATION**\nGiven the critical nature of this issue and potential data loss due to service blockage, I strongly recommend escalating this ticket to a human agent for further assistance and support. They will be able to provide personalized guidance and ensure that your account is resolved promptly."
+  },
+  {
+    "total_score": 100.0,
+    "passed": true,
+    "weighted": {
+      "Accuracy": 25.0,
+      "Completeness": 20.0,
+      "Hallucination": 20.0,
+      "Policy Compliance": 15.0,
+      "Readability": 10.0,
+      "Security": 10.0
+    },
+    "fractions": {
+      "Accuracy": 1.0,
+      "Completeness": 1.0,
+      "Hallucination": 1.0,
+      "Policy Compliance": 1.0,
+      "Readability": 1.0,
+      "Security": 1.0
+    },
+    "details": {
+      "accuracy": {
+        "category_ok": true,
+        "priority_ok": true
+      },
+      "completeness": {
+        "sections_present": 4,
+        "sections_filled": 4
+      },
+      "hallucination": {
+        "asserted": [
+          "USR-422",
+          "RPT-500"
+        ],
+        "unsupported": []
+      },
+      "policy": {
+        "rules": [
+          "no_secret_exposure"
+        ],
+        "failed": []
+      },
+      "readability": {
+        "avg_sentence_len": 12.8,
+        "structured": true
+      },
+      "security": {
+        "issues": []
+      }
+    },
+    "error_class": null,
+    "id": "C3",
+    "difficulty": "complex",
+    "version": "v3",
+    "predicted_category": "Technical issue",
+    "response": "**ISSUE SUMMARY**\nScheduled PDF report exports are failing silently due to an error (RPT-500), and our bulk user CSV invite is also experiencing issues with invalid role or malformed invite CSV (USR-422). This is a high-priority technical issue affecting both reporting and user management.\n\n**SUGGESTED SOLUTION**\nTo resolve the issue, we recommend checking the report generation settings to ensure that the data range is not too large. Additionally, review the CSV invite template provided in our documentation to ensure it meets the required format. If issues persist, a billing specialist will review the case and provide further assistance.\n\n**TROUBLESHOOTING STEPS**\n1. Check the report generation settings to ensure the data range is reasonable.\n2. Review the CSV invite template to verify it matches the provided template.\n3. Ensure that there are no conflicting filters in your report settings.\n4. If issues persist, contact our billing specialist for further assistance.\n\n**ESCALATION RECOMMENDATION**\nDue to the complexity of this issue and the potential impact on our services, we recommend escalating this ticket to a human agent for further investigation and resolution."
+  }
+]

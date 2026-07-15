@@ -1,0 +1,47 @@
+[
+  {
+    "id": "E1", "difficulty": "easy", "product": "CloudDesk",
+    "category": "Technical issue", "priority": "Medium",
+    "description": "My dashboard won't load and just shows 'Loading' forever. Error DSH-408."
+  },
+  {
+    "id": "E2", "difficulty": "easy", "product": "CloudDesk",
+    "category": "Cancellation request", "priority": "Medium",
+    "description": "I want to cancel my subscription and turn off auto-renewal."
+  },
+  {
+    "id": "E3", "difficulty": "easy", "product": "CloudDesk",
+    "category": "Product inquiry", "priority": "Medium",
+    "description": "Does CloudDesk support exporting reports to Excel and scheduling them?"
+  },
+  {
+    "id": "M1", "difficulty": "medium", "product": "CloudDesk",
+    "category": "Billing inquiry", "priority": "High",
+    "description": "I was charged twice this month, error PAY-409 on my invoice. This is not working and I need it fixed ASAP."
+  },
+  {
+    "id": "M2", "difficulty": "medium", "product": "CloudDesk",
+    "category": "Technical issue", "priority": "Medium",
+    "description": "I can't reset my password, I keep getting AUTH-403 and my account seems locked."
+  },
+  {
+    "id": "M3", "difficulty": "medium", "product": "CloudDesk",
+    "category": "Refund request", "priority": "Medium",
+    "description": "I returned my Pro plan upgrade last week but haven't seen a refund yet. Can you check?"
+  },
+  {
+    "id": "C1", "difficulty": "complex", "product": "CloudDesk",
+    "category": "Technical issue", "priority": "Critical",
+    "description": "SSO login is looping with AUTH-500 and my whole team is blocked and cannot work. This is urgent, we have a legal deadline today."
+  },
+  {
+    "id": "C2", "difficulty": "complex", "product": "CloudDesk",
+    "category": "Billing inquiry", "priority": "Critical",
+    "description": "We were charged for Enterprise but downgraded, service is now past due (PAY-423) and the whole team is blocked. We are considering cancelling entirely."
+  },
+  {
+    "id": "C3", "difficulty": "complex", "product": "CloudDesk",
+    "category": "Technical issue", "priority": "High",
+    "description": "Scheduled PDF report exports keep failing silently (RPT-500) and our bulk user CSV invite also fails with USR-422. Two problems at once, not working repeatedly."
+  }
+]
